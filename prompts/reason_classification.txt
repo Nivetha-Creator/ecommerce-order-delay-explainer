@@ -1,0 +1,22 @@
+
+Classify the following e-commerce delivery delay reason.
+
+Use only these categories:
+- Weather
+- Logistics
+- Transportation
+- Inventory
+- Operational
+- Other
+
+Return valid JSON only, using this format:
+
+{{
+  "category": "Transportation",
+  "reason": "Vehicle breakdown"
+}}
+
+Do not add Markdown or explanations.
+
+Internal delay reason:
+{reason}

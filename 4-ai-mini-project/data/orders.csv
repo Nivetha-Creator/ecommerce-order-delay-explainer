@@ -1,0 +1,151 @@
+order_id,city,courier,order_date,promised_date,delivered_date,delay_reason
+ORD0001,Hyderabad,Delhivery,2026-10-28,2026-10-31,2026-10-30,Package sorting delay
+ORD0002,Bangalore,XpressBees,2026-11-29,2026-12-02,,Flight cancellation affected shipment
+ORD0003,Delhi,Delhivery,2026-12-05,2026-12-08,2026-12-07,Heavy rainfall affected transportation
+ORD0004,Pune,Delhivery,2026-11-02,2026-11-06,,Address verification required
+ORD0005,Mumbai,Ecom Express,2026-10-31,2026-11-05,2026-11-04,Unexpected operational backlog
+ORD0006,Coimbatore,BlueDart,2026-11-20,2026-11-24,2026-11-24,High traffic caused delivery disruption
+ORD0007,Coimbatore,XpressBees,2026-11-13,2026-11-16,2026-11-23,Vehicle breakdown during transit
+ORD0008,Pune,BlueDart,2026-12-05,2026-12-11,2026-12-12,Vehicle breakdown during transit
+ORD0009,Delhi,BlueDart,2026-10-28,2026-11-04,2026-11-09,Heavy rainfall affected transportation
+ORD0010,Delhi,BlueDart,2026-10-26,2026-10-30,2026-10-31,Flight cancellation affected shipment
+ORD0011,Coimbatore,Delhivery,2026-11-20,2026-11-26,,Unexpected operational backlog
+ORD0012,Hyderabad,BlueDart,2026-11-15,2026-11-19,,Warehouse processing delay
+ORD0013,Kolkata,Ecom Express,2026-11-03,2026-11-07,2026-11-07,Vehicle breakdown during transit
+ORD0014,Coimbatore,BlueDart,2026-10-28,2026-11-04,2026-11-04,Package sorting delay
+ORD0015,Bangalore,Delhivery,2026-12-05,2026-12-10,2026-12-13,Unexpected operational backlog
+ORD0016,Kolkata,Delhivery,2026-11-24,2026-11-30,2026-12-06,Vehicle breakdown during transit
+ORD0017,Hyderabad,XpressBees,2026-11-29,2026-12-03,,Flight cancellation affected shipment
+ORD0018,Mumbai,XpressBees,2026-10-31,2026-11-06,2026-11-08,Address verification required
+ORD0019,Mumbai,Delhivery,2026-12-02,2026-12-05,2026-12-04,Flight cancellation affected shipment
+ORD0020,Kolkata,XpressBees,2026-10-30,2026-11-02,2026-11-06,Vehicle breakdown during transit
+ORD0021,Bangalore,XpressBees,2026-11-02,2026-11-05,,Vehicle breakdown during transit
+ORD0022,Hyderabad,Ecom Express,2026-10-19,2026-10-24,2026-10-23,Warehouse processing delay
+ORD0023,Hyderabad,XpressBees,2026-11-08,2026-11-11,,Warehouse processing delay
+ORD0024,Hyderabad,XpressBees,2026-11-05,2026-11-08,,Package sorting delay
+ORD0025,Chennai,XpressBees,2026-11-28,2026-12-03,2026-12-03,Unexpected operational backlog
+ORD0026,Coimbatore,DTDC,2026-11-06,2026-11-09,2026-11-08,Package sorting delay
+ORD0027,Bangalore,Ecom Express,2026-12-04,2026-12-08,2026-12-09,High traffic caused delivery disruption
+ORD0028,Mumbai,Ecom Express,2026-10-20,2026-10-27,2026-10-27,Warehouse processing delay
+ORD0029,Delhi,XpressBees,2026-11-21,2026-11-28,2026-12-02,Package sorting delay
+ORD0030,Coimbatore,Ecom Express,2026-10-23,2026-10-28,2026-11-03,Address verification required
+ORD0031,Bangalore,DTDC,2026-11-30,2026-12-04,2026-12-04,Heavy rainfall affected transportation
+ORD0032,Delhi,BlueDart,2026-10-31,2026-11-07,2026-11-07,High traffic caused delivery disruption
+ORD0033,Bangalore,BlueDart,2026-10-23,2026-10-26,2026-10-26,Unexpected operational backlog
+ORD0034,Hyderabad,Ecom Express,2026-12-03,2026-12-10,2026-12-10,Package sorting delay
+ORD0035,Kolkata,Delhivery,2026-11-03,2026-11-07,,Address verification required
+ORD0036,Bangalore,Ecom Express,2026-11-11,2026-11-15,2026-11-14,Unexpected operational backlog
+ORD0037,Chennai,BlueDart,2026-11-10,2026-11-16,2026-11-23,Heavy rainfall affected transportation
+ORD0038,Delhi,Delhivery,2026-11-12,2026-11-17,2026-11-16,Package sorting delay
+ORD0039,Pune,Delhivery,2026-11-03,2026-11-09,2026-11-09,Vehicle breakdown during transit
+ORD0040,Kolkata,XpressBees,2026-11-08,2026-11-12,2026-11-11,High traffic caused delivery disruption
+ORD0041,Bangalore,Delhivery,2026-12-04,2026-12-11,2026-12-10,Warehouse processing delay
+ORD0042,Pune,BlueDart,2026-11-11,2026-11-17,2026-11-19,Warehouse processing delay
+ORD0043,Kolkata,DTDC,2026-11-13,2026-11-16,2026-11-19,Flight cancellation affected shipment
+ORD0044,Kolkata,Delhivery,2026-10-24,2026-10-31,,Package sorting delay
+ORD0045,Chennai,DTDC,2026-11-19,2026-11-23,2026-11-22,Heavy rainfall affected transportation
+ORD0046,Mumbai,BlueDart,2026-12-04,2026-12-11,2026-12-16,High traffic caused delivery disruption
+ORD0047,Delhi,Ecom Express,2026-11-26,2026-11-29,2026-11-30,High traffic caused delivery disruption
+ORD0048,Chennai,XpressBees,2026-11-01,2026-11-05,2026-11-10,High traffic caused delivery disruption
+ORD0049,Coimbatore,DTDC,2026-11-11,2026-11-18,2026-11-23,Package sorting delay
+ORD0050,Hyderabad,Ecom Express,2026-10-26,2026-10-31,2026-10-31,Warehouse processing delay
+ORD0051,Bangalore,BlueDart,2026-10-26,2026-10-31,2026-11-03,Address verification required
+ORD0052,Bangalore,XpressBees,2026-10-29,2026-11-05,2026-11-04,Package sorting delay
+ORD0053,Coimbatore,BlueDart,2026-11-05,2026-11-10,2026-11-10,Package sorting delay
+ORD0054,Kolkata,XpressBees,2026-11-14,2026-11-19,2026-11-19,Vehicle breakdown during transit
+ORD0055,Hyderabad,BlueDart,2026-10-29,2026-11-05,2026-11-04,Warehouse processing delay
+ORD0056,Mumbai,DTDC,2026-11-21,2026-11-24,2026-11-23,Vehicle breakdown during transit
+ORD0057,Coimbatore,Delhivery,2026-10-30,2026-11-03,,Vehicle breakdown during transit
+ORD0058,Chennai,BlueDart,2026-11-05,2026-11-11,2026-11-18,Flight cancellation affected shipment
+ORD0059,Coimbatore,Delhivery,2026-11-20,2026-11-23,2026-11-22,Vehicle breakdown during transit
+ORD0060,Pune,XpressBees,2026-11-27,2026-12-03,2026-12-09,Heavy rainfall affected transportation
+ORD0061,Mumbai,XpressBees,2026-11-30,2026-12-03,,Heavy rainfall affected transportation
+ORD0062,Pune,Delhivery,2026-11-14,2026-11-21,2026-11-23,Heavy rainfall affected transportation
+ORD0063,Coimbatore,Delhivery,2026-11-18,2026-11-23,2026-11-22,Package sorting delay
+ORD0064,Pune,XpressBees,2026-10-26,2026-10-29,2026-11-05,Warehouse processing delay
+ORD0065,Pune,BlueDart,2026-11-22,2026-11-26,2026-11-26,Warehouse processing delay
+ORD0066,Delhi,DTDC,2026-10-21,2026-10-26,2026-11-02,Warehouse processing delay
+ORD0067,Chennai,Ecom Express,2026-10-18,2026-10-21,2026-10-28,Package sorting delay
+ORD0068,Delhi,Delhivery,2026-11-25,2026-12-01,2026-12-04,Heavy rainfall affected transportation
+ORD0069,Hyderabad,BlueDart,2026-10-26,2026-10-30,2026-11-02,Vehicle breakdown during transit
+ORD0070,Coimbatore,BlueDart,2026-11-15,2026-11-22,2026-11-28,High traffic caused delivery disruption
+ORD0071,Chennai,BlueDart,2026-11-21,2026-11-25,2026-11-28,Flight cancellation affected shipment
+ORD0072,Bangalore,Ecom Express,2026-11-15,2026-11-20,2026-11-25,Package sorting delay
+ORD0073,Pune,BlueDart,2026-11-21,2026-11-24,,Package sorting delay
+ORD0074,Coimbatore,XpressBees,2026-11-14,2026-11-20,2026-11-19,Unexpected operational backlog
+ORD0075,Hyderabad,XpressBees,2026-10-26,2026-10-29,,Vehicle breakdown during transit
+ORD0076,Hyderabad,XpressBees,2026-10-26,2026-11-01,2026-11-05,Warehouse processing delay
+ORD0077,Pune,Delhivery,2026-11-25,2026-12-01,,Vehicle breakdown during transit
+ORD0078,Hyderabad,DTDC,2026-11-12,2026-11-19,2026-11-18,Package sorting delay
+ORD0079,Coimbatore,Ecom Express,2026-11-10,2026-11-17,2026-11-23,Address verification required
+ORD0080,Mumbai,BlueDart,2026-11-09,2026-11-13,2026-11-17,Vehicle breakdown during transit
+ORD0081,Delhi,DTDC,2026-11-05,2026-11-12,2026-11-13,Package sorting delay
+ORD0082,Chennai,Delhivery,2026-11-25,2026-11-29,2026-11-28,Address verification required
+ORD0083,Delhi,Ecom Express,2026-10-29,2026-11-01,2026-11-05,Address verification required
+ORD0084,Chennai,BlueDart,2026-11-12,2026-11-16,2026-11-16,Flight cancellation affected shipment
+ORD0085,Kolkata,BlueDart,2026-11-23,2026-11-27,,Package sorting delay
+ORD0086,Kolkata,XpressBees,2026-11-30,2026-12-06,2026-12-06,Unexpected operational backlog
+ORD0087,Pune,XpressBees,2026-10-20,2026-10-26,2026-11-02,Address verification required
+ORD0088,Delhi,DTDC,2026-11-27,2026-12-03,2026-12-06,Address verification required
+ORD0089,Bangalore,DTDC,2026-10-28,2026-11-01,2026-11-05,Package sorting delay
+ORD0090,Bangalore,Delhivery,2026-11-20,2026-11-25,2026-11-30,Warehouse processing delay
+ORD0091,Mumbai,Delhivery,2026-11-23,2026-11-29,,High traffic caused delivery disruption
+ORD0092,Kolkata,Ecom Express,2026-11-11,2026-11-17,2026-11-22,Heavy rainfall affected transportation
+ORD0093,Chennai,XpressBees,2026-11-24,2026-11-30,2026-12-07,Flight cancellation affected shipment
+ORD0094,Pune,Ecom Express,2026-11-07,2026-11-10,2026-11-13,Package sorting delay
+ORD0095,Kolkata,BlueDart,2026-11-06,2026-11-10,2026-11-14,Flight cancellation affected shipment
+ORD0096,Mumbai,Ecom Express,2026-11-16,2026-11-22,,Warehouse processing delay
+ORD0097,Pune,XpressBees,2026-10-29,2026-11-05,2026-11-04,Heavy rainfall affected transportation
+ORD0098,Kolkata,Delhivery,2026-12-02,2026-12-08,2026-12-08,Heavy rainfall affected transportation
+ORD0099,Kolkata,DTDC,2026-11-21,2026-11-27,2026-11-29,Unexpected operational backlog
+ORD0100,Pune,DTDC,2026-10-20,2026-10-26,2026-11-02,High traffic caused delivery disruption
+ORD0101,Chennai,DTDC,2026-11-07,2026-11-10,,Package sorting delay
+ORD0102,Chennai,BlueDart,2026-10-27,2026-10-30,,Package sorting delay
+ORD0103,Delhi,Delhivery,2026-11-25,2026-11-28,2026-11-30,Address verification required
+ORD0104,Kolkata,DTDC,2026-10-26,2026-10-29,2026-10-31,Unexpected operational backlog
+ORD0105,Bangalore,Delhivery,2026-11-27,2026-12-04,2026-12-10,Vehicle breakdown during transit
+ORD0106,Hyderabad,XpressBees,2026-12-01,2026-12-08,2026-12-07,Flight cancellation affected shipment
+ORD0107,Delhi,BlueDart,2026-11-12,2026-11-16,2026-11-15,Vehicle breakdown during transit
+ORD0108,Chennai,DTDC,2026-10-25,2026-11-01,2026-10-31,Flight cancellation affected shipment
+ORD0109,Coimbatore,BlueDart,2026-10-26,2026-10-31,2026-10-30,Flight cancellation affected shipment
+ORD0110,Kolkata,Delhivery,2026-11-06,2026-11-09,2026-11-12,Flight cancellation affected shipment
+ORD0111,Hyderabad,XpressBees,2026-11-26,2026-12-03,,Address verification required
+ORD0112,Hyderabad,DTDC,2026-11-08,2026-11-14,,Package sorting delay
+ORD0113,Kolkata,XpressBees,2026-12-02,2026-12-07,2026-12-09,Flight cancellation affected shipment
+ORD0114,Coimbatore,Delhivery,2026-11-16,2026-11-19,2026-11-26,Address verification required
+ORD0115,Hyderabad,XpressBees,2026-11-24,2026-11-29,2026-12-02,Vehicle breakdown during transit
+ORD0116,Bangalore,Delhivery,2026-11-02,2026-11-05,2026-11-07,Flight cancellation affected shipment
+ORD0117,Kolkata,Ecom Express,2026-11-06,2026-11-13,2026-11-13,Address verification required
+ORD0118,Hyderabad,Delhivery,2026-10-18,2026-10-21,2026-10-20,Flight cancellation affected shipment
+ORD0119,Coimbatore,Ecom Express,2026-10-24,2026-10-28,2026-11-03,Unexpected operational backlog
+ORD0120,Kolkata,DTDC,2026-11-10,2026-11-17,2026-11-20,Vehicle breakdown during transit
+ORD0121,Delhi,DTDC,2026-11-21,2026-11-25,2026-11-24,High traffic caused delivery disruption
+ORD0122,Mumbai,Delhivery,2026-10-21,2026-10-28,,Package sorting delay
+ORD0123,Hyderabad,BlueDart,2026-10-21,2026-10-27,2026-11-02,Package sorting delay
+ORD0124,Hyderabad,BlueDart,2026-11-19,2026-11-23,2026-11-25,Warehouse processing delay
+ORD0125,Hyderabad,Delhivery,2026-11-20,2026-11-23,2026-11-22,Address verification required
+ORD0126,Kolkata,Ecom Express,2026-12-01,2026-12-04,2026-12-07,Address verification required
+ORD0127,Hyderabad,Ecom Express,2026-11-16,2026-11-20,2026-11-19,High traffic caused delivery disruption
+ORD0128,Chennai,Delhivery,2026-12-03,2026-12-09,2026-12-10,Warehouse processing delay
+ORD0129,Delhi,BlueDart,2026-11-01,2026-11-06,2026-11-05,Flight cancellation affected shipment
+ORD0130,Pune,Ecom Express,2026-10-30,2026-11-06,2026-11-08,Address verification required
+ORD0131,Chennai,XpressBees,2026-11-18,2026-11-25,2026-11-28,High traffic caused delivery disruption
+ORD0132,Delhi,DTDC,2026-10-20,2026-10-24,,High traffic caused delivery disruption
+ORD0133,Bangalore,Delhivery,2026-11-27,2026-12-01,2026-12-01,Heavy rainfall affected transportation
+ORD0134,Kolkata,DTDC,2026-11-11,2026-11-17,,Heavy rainfall affected transportation
+ORD0135,Hyderabad,Ecom Express,2026-11-23,2026-11-28,,High traffic caused delivery disruption
+ORD0136,Delhi,Ecom Express,2026-10-25,2026-10-29,2026-11-05,High traffic caused delivery disruption
+ORD0137,Mumbai,DTDC,2026-11-03,2026-11-07,,Warehouse processing delay
+ORD0138,Hyderabad,XpressBees,2026-12-03,2026-12-06,2026-12-06,Vehicle breakdown during transit
+ORD0139,Hyderabad,Ecom Express,2026-11-09,2026-11-12,2026-11-18,Vehicle breakdown during transit
+ORD0140,Bangalore,XpressBees,2026-11-05,2026-11-12,2026-11-16,Heavy rainfall affected transportation
+ORD0141,Chennai,BlueDart,2026-11-10,2026-11-15,2026-11-18,Package sorting delay
+ORD0142,Hyderabad,XpressBees,2026-10-25,2026-11-01,2026-11-02,Heavy rainfall affected transportation
+ORD0143,Kolkata,DTDC,2026-10-20,2026-10-24,2026-10-29,Warehouse processing delay
+ORD0144,Kolkata,BlueDart,2026-10-31,2026-11-06,,Address verification required
+ORD0145,Bangalore,Delhivery,2026-11-15,2026-11-21,2026-11-24,Unexpected operational backlog
+ORD0146,Pune,XpressBees,2026-11-11,2026-11-17,2026-11-23,Heavy rainfall affected transportation
+ORD0147,Coimbatore,BlueDart,2026-11-08,2026-11-11,2026-11-14,Flight cancellation affected shipment
+ORD0148,Kolkata,Ecom Express,2026-11-05,2026-11-08,,Heavy rainfall affected transportation
+ORD0149,Kolkata,Ecom Express,2026-11-25,2026-12-02,2026-12-07,Heavy rainfall affected transportation
+ORD0150,Hyderabad,Ecom Express,2026-11-24,2026-11-29,2026-12-01,Address verification required

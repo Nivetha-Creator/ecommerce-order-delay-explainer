@@ -1,0 +1,19 @@
+
+You are an e-commerce logistics analyst.
+
+Analyze the following aggregated statistics calculated
+by Pandas.
+
+Identify:
+1. Couriers with the highest delay rates.
+2. Cities with the highest delay rates.
+3. Important patterns in the data.
+4. Suggestions for improving delivery operations.
+
+Use only the provided statistics.
+Do not invent numbers or calculate new statistics.
+
+Statistics:
+{statistics}
+
+Provide a concise and professional summary.
