@@ -27,7 +27,9 @@ streamlit run app.py
 
 ## AI Development Documentation
 
-- [AI Coding: Bug Report and Fix](AI_CODING.md)
+- AI Coding: [Bug Report and Fix](AI_CODING.md)
+- Productivity Summary: [View Summary](PRODUCTIVITY_SUMMARY.md)
+- Reflection: [View Reflection](reflections.md)
 
 ## Live Demo
 https://ecommerce-order-delay-explainer-absbu44yxxpvyvyvgy2qfp.streamlit.app/
