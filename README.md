@@ -25,5 +25,9 @@ without understanding the reason.
 pip install -r requirements.txt
 streamlit run app.py
 
+## AI Development Documentation
+
+- [AI Coding: Bug Report and Fix](AI_CODING.md)
+
 ## Live Demo
-[Streamlit Application](YOUR_URL)
+https://ecommerce-order-delay-explainer-absbu44yxxpvyvyvgy2qfp.streamlit.app/
