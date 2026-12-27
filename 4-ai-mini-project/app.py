@@ -350,33 +350,13 @@ def generate_ai_summary(courier_stats, city_stats):
         max_tokens=500
     )
 
-
 # --------------------------------------------------
 # 9. AI DELAY REASON CLASSIFICATION
 # --------------------------------------------------
 
 def classify_reason(reason):
 
-    template = load_prompt(
-        "reason_classification.txt"
-    )
-
-    prompt = template.format(reason=reason)
-
-    response = call_groq(
-        prompt,
-        max_tokens=150
-    )
-
-    # Handle accidental Markdown code fences.
-    response = re.sub(
-        r"^```(?:json)?\s*|\s*```$",
-        "",
-        response.strip(),
-        flags=re.IGNORECASE
-    )
-
-    result = json.loads(response)
+    template = load_prompt("reason_classification.txt")
 
     allowed_categories = {
         "Weather",
@@ -387,15 +367,119 @@ def classify_reason(reason):
         "Other"
     }
 
-    if (
-        not isinstance(result, dict)
-        or set(result.keys()) != {"category", "reason"}
-        or result["category"] not in allowed_categories
-        or not isinstance(result["reason"], str)
-    ):
-        raise ValueError("Invalid AI classification output.")
+    prompt = (
+        template.format(reason=reason)
+        + "\n\nIMPORTANT OUTPUT RULES:\n"
+        + "Return exactly one valid JSON object.\n"
+        + "Do not include Markdown code fences.\n"
+        + "Do not include explanations outside the JSON.\n"
+        + "Use double quotes for all JSON keys and string values.\n"
+        + "The JSON must contain exactly these two keys: "
+        + '"category" and "reason".\n'
+        + "The category must be one of: "
+        + ", ".join(sorted(allowed_categories))
+        + ".\n"
+        + 'Example: {"category": "Weather", '
+        + '"reason": "Weather-related disruption"}\n'
+        + "Internal delay reason: " + str(reason)
+    )
 
-    return result
+    last_error = None
+
+    # Retry up to 3 times if the AI returns invalid JSON.
+    for attempt in range(3):
+
+        try:
+            response = call_groq(
+                prompt,
+                max_tokens=300
+            )
+
+            if not response:
+                raise ValueError("Empty response from Groq.")
+
+            # Remove accidental Markdown code fences.
+            cleaned = re.sub(
+                r"```(?:json)?",
+                "",
+                response,
+                flags=re.IGNORECASE
+            ).replace("```", "").strip()
+
+            # Extract the first JSON object, even if extra text exists.
+            decoder = json.JSONDecoder()
+            result = None
+
+            for index, character in enumerate(cleaned):
+                if character == "{":
+                    try:
+                        result, _ = decoder.raw_decode(
+                            cleaned[index:]
+                        )
+                        break
+                    except json.JSONDecodeError:
+                        continue
+
+            if result is None:
+                raise ValueError(
+                    "No valid JSON object found in AI response."
+                )
+
+            # Validate the response structure.
+            if not isinstance(result, dict):
+                raise ValueError("AI response is not a JSON object.")
+
+            if set(result.keys()) != {"category", "reason"}:
+                raise ValueError(
+                    "JSON must contain only category and reason."
+                )
+
+            category = result["category"]
+            classification = result["reason"]
+
+            if not isinstance(category, str):
+                raise ValueError("Category must be a string.")
+
+            if not isinstance(classification, str):
+                raise ValueError("Reason must be a string.")
+
+            category = category.strip()
+            classification = classification.strip()
+
+            if category not in allowed_categories:
+                raise ValueError(
+                    f"Invalid category returned: {category}"
+                )
+
+            if not classification:
+                raise ValueError("Classification reason is empty.")
+
+            return {
+                "category": category,
+                "reason": classification
+            }
+
+        except (json.JSONDecodeError, ValueError) as error:
+
+            last_error = str(error)
+
+            # Ask the model to correct its previous response.
+            prompt = (
+                "Classify this e-commerce order delay reason:\n"
+                + str(reason)
+                + "\nReturn ONLY one valid JSON object.\n"
+                + 'Format: {"category": "Weather", '
+                + '"reason": "Weather-related disruption"}\n'
+                + "Allowed categories: "
+                + ", ".join(sorted(allowed_categories))
+                + ". Use double quotes. No Markdown or extra text."
+            )
+
+    raise ValueError(
+        f"Classification failed after 3 attempts. "
+        f"Last error: {last_error}"
+    )
+
 
 
 # --------------------------------------------------
