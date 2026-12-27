@@ -1,7 +1,7 @@
 
 Classify the following e-commerce delivery delay reason.
 
-Use only these categories:
+Choose exactly ONE category:
 - Weather
 - Logistics
 - Transportation
@@ -9,14 +9,22 @@ Use only these categories:
 - Operational
 - Other
 
-Return valid JSON only, using this format:
+Return exactly one valid JSON object with these two string keys:
+"category" and "reason".
 
+Rules:
+1. Use double quotes for all keys and string values.
+2. Do not include trailing commas.
+3. Do not include Markdown code fences.
+4. Do not include explanations outside the JSON.
+5. Do not leave any JSON string unfinished.
+6. The category must match one of the six allowed categories.
+
+Example:
 {{
   "category": "Transportation",
   "reason": "Vehicle breakdown"
 }}
-
-Do not add Markdown or explanations.
 
 Internal delay reason:
 {reason}
