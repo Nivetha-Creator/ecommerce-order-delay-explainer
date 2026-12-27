@@ -1,51 +1,29 @@
-
 # E-commerce Order Delay Explainer
 
-## Problem Statement
-E-commerce businesses face delivery delays that affect customer satisfaction.
-This application analyzes order data, identifies delayed deliveries and
-generates customer-friendly apology messages using Generative AI.
+## Overview
+An AI-powered application that explains
+why an e-commerce order may be delayed
+and provides a clear explanation to users.
 
-## Tech Stack
+## Problem Statement
+Customers often receive delayed orders
+without understanding the reason.
+
+## Technologies Used
 - Python
 - Streamlit
-- Pandas
-- Groq API
-- LLM
+- AI API
+- Git and GitHub
 
-## Dataset
-The application uses a synthetic dataset containing 150 e-commerce orders.
+## Features
+- Order delay explanation
+- User-friendly interface
+- AI-generated responses
+- Error handling
 
-Columns:
-- order_id
-- city
-- courier
-- order_date
-- promised_date
-- delivered_date
-- delay_reason
+## How to Run
+pip install -r requirements.txt
+streamlit run app.py
 
-## AI Workflow
-1. Upload order data through Streamlit.
-2. Validate and process CSV using Pandas.
-3. Calculate delivery delays.
-4. Analyze courier and city performance.
-5. Generate customer messages using Groq.
-6. Classify delay reasons into standard categories.
-7. Validate customer messages for safety.
-8. Export generated messages as CSV.
-
-## AI Safety
-- No internal notes in customer messages.
-- No courier names or courier blame.
-- No new delivery dates.
-- Maximum 60 words per message.
-
-## Testing
-See test-log.md for test results.
-
-## Deployment
-Streamlit Community Cloud.
-
-## Live Application
-To be added after deployment.
+## Live Demo
+[Streamlit Application](YOUR_URL)
